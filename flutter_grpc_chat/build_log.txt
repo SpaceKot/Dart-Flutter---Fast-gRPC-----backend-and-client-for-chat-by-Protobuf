@@ -1,0 +1,17 @@
+﻿Building Windows application...                                 
+flutter : C:\Program Files\Microsoft Visual 
+Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(254,5): error MSB8066: Custom build for 
+'C:\Users\onoro\OneDrive\Desktop\@projects different languages@\Dart+Flutter - Fast gRPC     backend and client for 
+chat by Protobuf\build\windows\x64\CMakeFiles\4886915c024525b6af8755d1fbb14d3d\flutter_windows.dll.rule;C:\Users\onoro\
+OneDrive\Desktop\@projects different languages@\Dart+Flutter - Fast gRPC     backend and client for chat by 
+Protobuf\build\windows\x64\CMakeFiles\14922ecc684958b37ecbf7021d62a153\flutter_assemble.rule' exited with code 1. 
+[C:\Users\onoro\OneDrive\Desktop\@projects different languages@\Dart+Flutter - Fast gRPC     backend and client for 
+chat by Protobuf\build\windows\x64\flutter\flutter_assemble.vcxproj]
+At C:\Users\onoro\AppData\Local\Temp\ps-script-54448a61-390d-4a99-b7d4-4e5c6ee5952b.ps1:107 char:1
++ flutter build windows --debug 2>&1 | Out-File -FilePath build_log.txt ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Program File...semble.vcxproj]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Building Windows application...                                     5.5s
+Build process failed.
